@@ -21,6 +21,9 @@ jobs:
         with:
           channel: stable
 
+      - name: Generate iOS project
+        run: flutter create --platforms=ios --org com.nico --project-name pocket_toolkit .
+
       - name: Install dependencies
         run: flutter pub get
 
